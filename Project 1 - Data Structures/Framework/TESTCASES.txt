@@ -1,0 +1,57 @@
+// Min Heap operations - Rigorous
+// Test inserting many elements with various priorities
+INSERT_ELEMENT 50 5
+INSERT_ELEMENT 30 3
+INSERT_ELEMENT 20 2
+INSERT_ELEMENT 40 4
+INSERT_ELEMENT 10 1
+INSERT_ELEMENT 60 6
+INSERT_ELEMENT 70 7
+INSERT_ELEMENT 80 8
+IS_HEAP_EMPTY
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+// Test extract min repeatedly and check heap state
+EXTRACT_MIN
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+EXTRACT_MIN
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+// Test decrease key at different positions
+DECREASE_KEY 3 0  // Decrease to make it the new min
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+DECREASE_KEY 2 9  // Increase (should be rejected or handled)
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+// Test remove element from different positions
+REMOVE_ELEMENT 0  // Remove root
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+REMOVE_ELEMENT 2  // Remove from middle
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+// Test edge cases - empty the heap
+EXTRACT_MIN
+EXTRACT_MIN
+EXTRACT_MIN
+EXTRACT_MIN
+IS_HEAP_EMPTY
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+// Test insertions after emptying
+INSERT_ELEMENT 25 2
+INSERT_ELEMENT 15 1
+IS_HEAP_EMPTY
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+// Test mixed operations
+EXTRACT_MIN
+INSERT_ELEMENT 35 3
+DECREASE_KEY 0 0
+PEEK_HEAP
+LIST_HEAP_ELEMENTS
+REMOVE_ELEMENT 0
+IS_HEAP_EMPTY
+LIST_HEAP_ELEMENTS

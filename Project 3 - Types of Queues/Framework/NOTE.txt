@@ -1,0 +1,9 @@
+rename fcfs_skeleton.c file to fcfs.c
+
+rename sfj_skeleton.c file to sjf.c
+
+rename srt_skeleton.c file to srt.c
+
+rename rr_skeleton.c file to rr.c
+
+rename priority_np_skeleton.c file to priority_np.c

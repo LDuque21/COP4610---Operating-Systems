@@ -1,0 +1,3 @@
+rename client_skeleton.c file to client.c
+
+rename server_skeleton.c file to server.c
